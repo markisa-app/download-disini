@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://markisa-app.github.io/download-disini/sitemap.xml
